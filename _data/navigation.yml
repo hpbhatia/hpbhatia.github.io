@@ -13,11 +13,11 @@ main:
   - title: "Teaching"
     url: /teaching/
 
-  - title: "Talks & Seminars"
-    url: /talks/
+  #- title: "Talks & Seminars"
+  #  url: /talks/
 
   - title: "CV"
-    url: /files/Hargun_Bhatia_CV.pdf
+    url: /files/acad_cv_upd_dec26.pdf
  #  url: /cv/
     
  # - title: "Guide"
