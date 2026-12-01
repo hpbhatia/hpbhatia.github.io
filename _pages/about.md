@@ -14,6 +14,4 @@ I am broadly interested in number theory and representation theory, particularly
 
 I expect to complete my Ph.D. in June 2027. Before coming to UC San Diego, I received a B.S. in Mathematics and Scientific Computing from IIT Kanpur in 2021.
 
-I am on the job market for postdoctoral and teaching positions in mathematics.
-
-You can find my CV [here](/files/acad_cv_upd_recent.pdf). 
+I am on the job market for postdoctoral and teaching positions in mathematics beginning Fall 2027.
